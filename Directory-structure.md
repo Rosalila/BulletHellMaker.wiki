@@ -1,5 +1,7 @@
 Here you will find the all the folder and files you can edit or create to make a game. Click on the image to expand it and see all the directory structure of the engine.
 
+![My Unicorn](http://github.com/unicorn.png)
+
 ### /
 
 Root directory of the game.
