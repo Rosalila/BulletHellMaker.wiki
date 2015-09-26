@@ -20,7 +20,7 @@ Bold represents the **Tags**.
 Italic represents the **attributes**.
 * **\<LifeBar/>** - Character's life or health bar and the PNG image that contains the bar.
  * **x** - Life bar position x.
- * **y** - Life bar position y.
+   * **y** - Life bar position y.
 * **color_r** - Red color value from 0 to 255.
 * ​**color_g** - Green color value from 0 to 255.
 * **color_b** - Blue color value from 0 to 255.
