@@ -40,7 +40,7 @@ Italic represents the ''attributes''.
 * **<char/>** - Represents a single playable character.
 * **name** - The characters name, this name has to match with the folder name under chars/.
 * **<Stages/>** - Stages that the engine will look for.
-* **<'''​'''stages/>** - Represent a single stage.
+* ** <stages/> ** - Represent a single stage.
 * **​name** - The stage name, this name has to match with folder name under stages/.
 
 #Cookbook
