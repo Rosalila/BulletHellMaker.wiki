@@ -2,7 +2,7 @@ This is a guide to create your own STG game using the Rosalila STG engine. You w
 
 #Engine website
 
-This wiki is a guide only. If you want more information go to the [http://rosalilastudio.com/index.php/pc-games/81-rosalila-stg-engine engine web site].
+This wiki is a guide only. If you want more information go to the [http://rosalilastudio.com/index.php/pc-games/81-rosalila-stg-engine] (engine web site).
 
 ##Customizing an exisiting game
 
@@ -19,10 +19,11 @@ There are a lot of things you can customize! As a first step I would recommend y
  Edit the "velocity" attribute in
  chars/Iguro/main.xml
 
-##Creating a new character==
-#Create a new folder in chars/ with the name of the character
-#Use the Rectangle, Diamond or Triangle chars as a template copying all the files inside into your newly created folder.
-#Go to config.xml on the game root directory, add <char name="folder name here"/> under the <Char> tag.
+##Creating a new character
+
+- Create a new folder in chars/ with the name of the character
+- Use the Rectangle, Diamond or Triangle chars as a template copying all the files inside into your newly created folder.
+- Go to config.xml on the game root directory, add <char name="folder name here"/> under the <Char> tag.
 Example adding the character "Foo" (must have the same name of the folder created):
 
     Config.xml
