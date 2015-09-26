@@ -1,8 +1,6 @@
 [[File:Directory_structure.png|thumb|STG engine directory structure]] 
 Here you will find the all the folder and files you can edit or create to make a game. Click on the image to expand it and see all the directory structure of the engine.
 
-==/==
-
 Root directory of the game.
 *STG - The binary (STG.exe in windows) double click this to run the game.
 *[[config.xml]] - Definition of game settings.
