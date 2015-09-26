@@ -38,8 +38,8 @@ Italic represents the **attributes**.
 * **\<Sprites/>** - Character's animations depending on the state.
   * **orientation** - The state of the character. ("idle", "up","down","left", "right", "destroyed for the player) ("idle", "destroyed" for the enemy).
   * **sound** - The sound played at the beginning of the state change. This sound is not looped.
-* ​**\<Sprite/>** - Single character's animation frame.
-  * ​**path** - Image file path.
+    * ​**\<Sprite/>** - Single character's animation frame.
+      * ​**path** - Image file path.
 
 ##Cookbook
 
