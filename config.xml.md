@@ -3,7 +3,7 @@
 
 ##Image description
 
-* The *tags* are colored in '''emerald'''.
+* The **tags** are colored in '''emerald'''.
 * The '''attributes''' are colored in '''violet'''.
 * The '''tag texts''' (not the attributes) are colored in '''orange'''.
 * '''[allows multiple]''' : The engine recognizes multiple tags declaration.
