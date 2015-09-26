@@ -2,7 +2,7 @@
 
 <span style="line-height:20px;">Character's main attributes definition.\</span>
 
-==Image description==
+##Image description
 
 * The **tags** are colored in **emerald**.
 * The **attributes** are colored in **violet**.
@@ -14,7 +14,8 @@
 * **[mandatory]** : The attribute is mandatory and has to be defined.
 * **[default=X]** : If the attribute is not defined, it will take the X value as default.
 
-==Tags description==
+##Tags description
+
 Bold represents the **Tags**.
 
 Italic represents the **attributes**.
