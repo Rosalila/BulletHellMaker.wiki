@@ -28,7 +28,7 @@ Italic represents the **attributes**.
 * **y** - Hitbox y position relative to the character.
 * **width** - Hitbox width.
 * **height** - Hitbox height.
-* **​**angle** - Hitbox rotation by its own center.
+* **angle** - Hitbox rotation by its own center.
 * **\<Sprite/>** - Bullet's single animation frame.
 * **​path** - Image file path.
 * **\<OnHit/>** - Animation triggered before disapear.
