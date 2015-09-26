@@ -2,28 +2,21 @@ This is a guide to create your own STG game using the Rosalila STG engine. You w
 
 #Engine website
 
-This wiki is a guide only. If you want more information go to the [engine web site](http://rosalilastudio.com/index.php/pc-games/81-rosalila-stg-engine) .
-
-[http://rosalilastudio.com/index.php/pc-games/81-rosalila-stg-engine](fdsa)
-
+This wiki is a guide only. If you want more information go to the [engine web site](http://rosalilastudio.com/index.php/pc-games/81-rosalila-stg-engine).
 
 
 ##Customizing an exisiting game
 
-There are a lot of things you can customize! As a first step I would recommend you to download the demo from the [http://rosalilastudio.com/index.php/pc-games/81-rosalila-stg-engine engine web site], and look for the .png and .xml files. Remplace the PNGs with others images (I'll recommend using PNG only) and take a look at the XMLs and change the values.
+There are a lot of things you can customize! As a first step I would recommend you to download the demo from the [engine web site](http://rosalilastudio.com/index.php/pc-games/81-rosalila-stg-engine), and look for the .png and .xml files. Remplace the PNGs with others images (I'll recommend using PNG only) and take a look at the XMLs and change the values.
 
 ##Examples:
- '''Changing the start screen'''
+###Changing the start screen'''
+Remplace this image: menu/startscreen.png
  
- Remplace this image:
- menu/startscreen.png
- 
- '''Changing the player velocity'''
- 
- Edit the "velocity" attribute in
- chars/Iguro/main.xml
+###Changing the player velocity'''
+Edit the "velocity" attribute in chars/Iguro/main.xml
 
-##Creating a new character
+###Creating a new character
 
 - Create a new folder in chars/ with the name of the character
 - Use the Rectangle, Diamond or Triangle chars as a template copying all the files inside into your newly created folder.
