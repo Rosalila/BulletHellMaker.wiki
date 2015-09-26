@@ -4,7 +4,7 @@ This is a guide to create your own STG game using the Rosalila STG engine. You w
 
 This wiki is a guide only. If you want more information go to the [http://rosalilastudio.com/index.php/pc-games/81-rosalila-stg-engine](engine web site) .
 
-[fdsa](fdsa)
+[http://rosalilastudio.com/index.php/pc-games/81-rosalila-stg-engine](fdsa)
 
 ##Customizing an exisiting game
 
