@@ -10,7 +10,7 @@
     * *max_velocity* [integer] [default = 9999999] - Maximum velocity.
     * *acceleration* [integer] [default = 0] - Each iteration (depending on a_frequency) this amount is added to the velocity.
     * *a_frequency* [integer] [default = 0] - Frequency in wich the acceleration will take effect.
-    * *angle* [integer] [default = ] - Initial angle.
+    * *angle* [integer] [default = 0] - Initial angle.
     * *angle_change* [integer] [default = 0] - Each iteration (depending on ac_frequency and stop_ac_at) this amount is added to the angle.
     * *stop_ac_at* [integer] [default = never] - Stops the angle change at this iteration.
     * *ac_frequency* [integer] [default = 0] - Frequency in wich the angle change frequency will take effect.
