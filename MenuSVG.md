@@ -4,10 +4,6 @@ Menus are desinged to be created and edited using the SVG format so you can use 
 
 #Tags description
 
-Bold represents the **Tags**.
-
-Italic represents the **attributes**.
-
 * **\<svg/>** - Standard that let us know that we're using SVG.
   * **\<g/>** - SVG standard that indicates where are the graphics components.
     * **\<image/> (no type) [allows multiple]** - Image displayed on the menu. Allows sonme effects as fade in or displacement.
