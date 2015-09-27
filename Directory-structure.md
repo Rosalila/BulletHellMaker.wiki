@@ -1,6 +1,6 @@
 In this page you will find the all the folder and files you can edit or create to make a game.
 
-##Root directory of the game.
+##Games's root directory
 * STG - The binary (STG.exe in windows) double click this to run the game.
 * log - Log of the last game run, you can find here the errors in the XML. If you want to report a bug please send this file right after the game crashed.
 
