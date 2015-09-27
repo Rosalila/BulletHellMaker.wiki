@@ -2,24 +2,26 @@
 
 Menus are desinged to be created and edited using the SVG format so you can use [Inkscape](http://inkscape.org/) as a GUI. Inside Inkscape just pres \<ctrl + shift + x> and you can add, delete and set SVG tags and attributes. However you can edit them whitout Inkscape because SVG works the same way as XML.
 
-==Tags description==
+#Tags description
+
 Bold represents the **Tags**.
 
 Italic represents the **attributes**.
+
 * **\<svg/>** - Standard that let us know that we're using SVG.
   * **\<g/>** - SVG standard that indicates where are the graphics components.
-    * **\<image/> (no type)** - Image displayed on the menu. Allows sonme effects as fade in or displacement.
-      * ​**xlink:href** - Image path, select a relative path so the game can work on multiple PCs.
-      * **x** - Image position x on the screen.
-      * **y** - Image position y on the screen.
-      * **width** - Image width.
-      * **height** - Image height.
-      * **displacement_x** - Each iteration, this value will be added to the position in the x axis of the image.
-      * **displacement_y** - Each iteration, this value will be added to the position in the y axis of the image.
-      * **stop_displacement_x_at** - Stops the displacement_x at this iteration.
-      * **stop_displacement_y_at** - Stops the displacement_y at this iteration.
-      * **fade_in_initial** - Initial transparency value from 0 to 255.
-      * **fade_in_speed** - Each iteration, this value will be added to the tranparency of the image.
+    * **\<image/> [allows multiple] (no type)** - Image displayed on the menu. Allows sonme effects as fade in or displacement.
+      * ​*xlink:href* [string] [mandatory] - Image path, select a relative path so the game can work on multiple PCs.
+      * *x* [integer] [default = 0] - Image position x on the screen.
+      * *y* [integer] [default = 0] - Image position y on the screen.
+      * *width* [integer] [default = 0] - Image width.
+      * *height* [integer] [default = 0] - Image height.
+      * *displacement_x* [integer] [default = 0]- Each iteration, this value will be added to the position in the x axis of the image.
+      * *displacement_y* [integer] [default = 0] - Each iteration, this value will be added to the position in the y axis of the image.
+      * *stop_displacement_x_at* [integer] [default = 0] - Stops the displacement_x at this iteration.
+      * *stop_displacement_y_at* [integer] [default = 0] - Stops the displacement_y at this iteration.
+      * *fade_in_initial* [integer] [default = no fade in] - Initial transparency value from 0 to 255.
+      * *fade_in_speed* [integer] [default = 0] - Each iteration, this value will be added to the tranparency of the image.
     * **\<image/> (type="button")** - Button that send us to another menu.
       * ​**xlink:href** - Button image path, select a relative path so the game can work on multiple PCs.
       * **action** - Action that will be executed when pressed. For now the only action available is "load" to load another menu.
