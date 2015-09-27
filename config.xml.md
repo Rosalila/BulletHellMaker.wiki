@@ -22,8 +22,8 @@
   * *blue* [integer] [default=0] - Blue color value from 0 to 255.
   * *size* [integer] [default=0] - Font size.
 * **\<Chars/>** - Playable characters that the engine will look for.
-  * *\<char/>* - Represents a single playable character.
-  * *name* - The characters name, this name has to match with the folder name under chars/.
+  * **\<char/>** [allows multiple] - Represents a single playable character.
+    * *name* [string] [mandatory]- The characters name, this name has to match with the folder name under chars/.
 * **\<Stages/>** - Stages that the engine will look for.
-  * *\<stage/>* - Represent a single stage.
-  * *​name* - The stage name, this name has to match with folder name under stages/.
+  * *\<stage/>* [allows multiple] - Represent a single stage.
+  * *​name* [string] [mandatory] - The stage name, this name has to match with folder name under stages/.
