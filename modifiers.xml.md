@@ -1,4 +1,4 @@
-#Changes of the enemy trough time (iterations)
+#Changes of the enemy trough time (frames)
 
 ##Tags description
 
