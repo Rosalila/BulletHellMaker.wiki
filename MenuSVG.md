@@ -23,20 +23,20 @@ Italic represents the **attributes**.
       * *fade_in_initial* [integer] [default = no fade in] - Initial transparency value from 0 to 255.
       * *fade_in_speed* [integer] [default = 0] - Each iteration, this value will be added to the tranparency of the image.
     * **\<image/> (type="button")** - Button that send us to another menu.
-      * ​**xlink:href** - Button image path, select a relative path so the game can work on multiple PCs.
-      * **action** - Action that will be executed when pressed. For now the only action available is "load" to load another menu.
-      * **load_menu** - Menu to load path, select a relative path so the game can work on multiple PCs.
-      * **x** - Button position x on the screen.
-      * **y** - Button position y on the screen.
-      * **width** - Image's width.
-      * **height** - Image's height.
-      * **text_x** - Text position x displayed in the menu, this is relative to the button position.
-      * **text_y** - Text position y displayed in the menu, this is relative to the button position.
-      * **text** - Text string displayed.
-      * **image_selected** - Image displayed when the button is selected.
-      * **text_x_selected** - Text position x when the button is selected, this is relative to the button position.
-      * **text_y_selected** - Text position y when the button is selected, this is relative to the button position.
-      * **text_selected** - Text displayed when the button is selected.
+      * ​*xlink:href* [string] [mandatory] - Button image path, select a relative path so the game can work on multiple PCs.
+      * *action* [string] [default = none] - Action that will be executed when pressed. For now the only action available is "load" to load another menu.
+      * *load_menu* [string] [default = none] - Menu to load path, select a relative path so the game can work on multiple PCs.
+      * *x* [string] [default = 0] - Button position x on the screen.
+      * *y* [string] [default = 0] - Button position y on the screen.
+      * *width* [string] [default = 0] - Image's width.
+      * *height* [string] [default = 0] - Image's height.
+      * *text_x* [string] [default = x] - Text position x displayed in the menu, this is relative to the button position.
+      * *text_y* [string] [default = y] - Text position y displayed in the menu, this is relative to the button position.
+      * *text* [string] [default = none] - Text string displayed.
+      * *image_selected* [string] [default = xlink:href] - Image displayed when the button is selected.
+      * *text_x_selected* [string] [default = text_x] - Text position x when the button is selected, this is relative to the button position.
+      * *text_y_selected* [string] [default = text_y] - Text position y when the button is selected, this is relative to the button position.
+      * *text_selected* [string] [default = text] - Text displayed when the button is selected.
     * **\<rect/> (type="char_select")** - Character selector.
       * **x** - Character selector position x on the screen.
       * **y** - Character selector position y on the screen.
