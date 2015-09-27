@@ -71,7 +71,7 @@ Italic represents the **attributes**.
       * *arrow_left_y_selected* [integer] [default = y] - Left arrow position y on selected, relative to the stage select position.
       * *arrow_right_x_selected* [integer] [default = x] - Right arrow position x on selected, relative to the stage select position.
       * *arrow_right_y_selected* [integer] [default = y] - Right arrow position y on selected, relative to the stage select position.
-    * **\<text/>** - Text displayed in the menu
-      * **x** - Text position in the screen's x axsis.
-      * **y** - Text position in the screen's y axsis.
-      * **\<tspan/>** - The \<tspan/> text (not the attributes, the text) represents the text displayed.
+    * **\<text/>** [allows multiple] - Text displayed in the menu
+      * *x* [integer] [default = 0] - Text position in the screen's x axsis.
+      * *y* [integer] [default = 0] - Text position in the screen's y axsis.
+      * **\<tspan/>** [string] [default = none] - The \<tspan/> text (not the attributes, the text) represents the text displayed.
