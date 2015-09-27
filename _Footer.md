@@ -1,2 +1,4 @@
-* Getting started
-* Cookbook
+* [[Home]]
+* [[Getting Started]]
+* [[Directory structure]]
+* [[Cookbook]]
