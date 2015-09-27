@@ -38,24 +38,24 @@ Italic represents the **attributes**.
       * *text_y_selected* [string] [default = text_y] - Text position y when the button is selected, this is relative to the button position.
       * *text_selected* [string] [default = text] - Text displayed when the button is selected.
     * **\<rect/> (type="char_select")** - Character selector.
-      * **x** - Character selector position x on the screen.
-      * **y** - Character selector position y on the screen.
-      * **size_x** - Amounts of columns of selectable characters.
-      * **size_y** - Amounts of rows of selectable characters.
-      * **box_size_x** - Box width.
-      * **box_size_y** - Box height.
-      * **box_separation_x** - Amounts of pixels that separate each box in the x axis.
-      * **box_separation_y** - Amounts of pixels that separate each box in the y axis.
-      * **chars_player1** - Amount of selectable characters for player 1.
-      * **chars_player2** - Amount of selectable character for player 2.
-      * **preview_player1_x** - Player 1 preview position x on the screen.
-      * **preview_player1_y** - Player 1 preview position y on the screen.
-      * **preview_player2_x** - Player 2 preview position x on the screen.
-      * **preview_player2_y** - Player 2 preview position y on the screen.
-      * **player_1_cursor_x** - Player 1 cursor's initial position x.
-      * **player_1_cursor_y** - Player 1 cursor's initial position y.
-      * **player_2_cursor_x** - Player 2 cursor's initial position x.
-      * **player_2_cursor_y** - Player 2 cursor's initial position y.
+      * *x* [integer] [default = 0] - Character selector position x on the screen.
+      * *y* [integer] [default = 0] - Character selector position y on the screen.
+      * *size_x* [integer] [default = 3] - Amounts of columns of selectable characters.
+      * *size_y* [integer] [default = 3] - Amounts of rows of selectable characters.
+      * *box_size_x* [integer] [default = 100] - Box width.
+      * *box_size_y* [integer] [default = 100] - Box height.
+      * *box_separation_x* [integer] [default = 0] - Amounts of pixels that separate each box in the x axis.
+      * *box_separation_y* [integer] [default = 0] - Amounts of pixels that separate each box in the y axis.
+      * *chars_player1* [integer] [default = 1] - Amount of selectable characters for player 1.
+      * *chars_player2* [integer] [default = 1] - Amount of selectable character for player 2.
+      * *preview_player1_x* [integer] [default = 0] - Player 1 preview position x on the screen.
+      * *preview_player1_y* [integer] [default = 0] - Player 1 preview position y on the screen.
+      * *preview_player2_x* [integer] [default = 0] - Player 2 preview position x on the screen.
+      * *preview_player2_y* [integer] [default = 0] - Player 2 preview position y on the screen.
+      * *player_1_cursor_x* [integer] [default = 0] - Player 1 cursor's initial position x.
+      * *player_1_cursor_y* [integer] [default = 0] - Player 1 cursor's initial position y.
+      * *player_2_cursor_x* [integer] [default = 0] - Player 2 cursor's initial position x.
+      * *player_2_cursor_y* [integer] [default = 0] - Player 2 cursor's initial position y.
     * **\<​rect/> (type="stage_select")** - Stage selector.
       * **x** - Stage selector position x on the screen.
       * **y** - Stage selector position y on the screen.
