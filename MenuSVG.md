@@ -1,15 +1,7 @@
-[[File:MenuSVG.png|thumb]]Menus are desinged to be created and edited using the SVG format so you can use [http://inkscape.org/ Inkscape] as a GUI. Inside Inkscape just pres \<ctrl + shift + x> and you can add, delete and set SVG tags and attributes. However you can edit them whitout Inkscape because SVG works the same way as XML.
-==Image description==
+#Menu definition
 
-* The **tags** are colored in **emerald**.
-* The **attributes** are colored in **violet**.
-* The **tag texts** (not the attributes) are colored in **orange**.
-* **[allows multiple]** : The engine recognizes multiple tags declaration.
-* **[integer]** : The attribute is a numeric integer value. (examples: "128", "24", "53")
-* **[string]** : The attribute is a text string value. (example: "Basic bullet", "misc/winner/1.png", "Chuy")
-* **[yes/no]** : The attribute is a boolean "yes" or "no" vaule. (example: "yes", "no").
-* **[mandatory]** : The attribute is mandatory and has to be defined.
-* **[default=X]** : If the attribute is not defined, it will take the X value as default.
+Menus are desinged to be created and edited using the SVG format so you can use [http://inkscape.org/](Inkscape) as a GUI. Inside Inkscape just pres \<ctrl + shift + x> and you can add, delete and set SVG tags and attributes. However you can edit them whitout Inkscape because SVG works the same way as XML.
+
 ==Tags description==
 Bold represents the **Tags**.
 
