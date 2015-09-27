@@ -3,7 +3,7 @@
 ##Tags description
 
 * **<Modifier/>** [allows multiple] - Represents a modification to the enemy attributes in a given iteration.
-  * **at** [integer] [mandatory] - [[Glossary#Iteration|Iteration]] at which the modification will be done.
+  * **at** [integer] [mandatory] - Frame at which the modification will be done.
   * **velocity** [integer] [default = do nothing] - Character's velocity.
   * **angle** [integer] [default = do nothing] - Character's angle.
   * **pattern_type** [string] [default = do nothing] - Pattern type name defined in [[patterns.xml]].
