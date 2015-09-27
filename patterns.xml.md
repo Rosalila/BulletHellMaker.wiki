@@ -1,24 +1,7 @@
-[[File:Patterns_xml.png|thumb|Character's patterns.xml mind map description]]
-
-<span style="line-height:20px;">Character's patterns definition.</span>
-
-##Image description
-
-* The **tags** are colored in **emerald**.
-* The **attributes** are colored in **violet**.
-* The **tag texts** (not the attributes) are colored in **orange**.
-* **[allows multiple]** : The engine recognizes multiple tags declaration.
-* **[integer]** : The attribute is a numeric integer value. (examples: "128", "24", "53")
-* **[string]** : The attribute is a text string value. (example: "Basic bullet", "misc/winner/1.png", "Chuy")
-* **[yes/no]** : The attribute is a boolean "yes" or "no" vaule. (example: "yes", "no").
-* **[mandatory]** : The attribute is mandatory and has to be defined.
-* **[default=X]** : If the attribute is not defined, it will take the X value as default.
+#Character's patterns definition.
 
 ##Tags description
 
-Bold represents the **Tags**.
-
-Italic represents the **attributes**.
 * **<Type/>** - Group of patterns. For the players, this represent the change of patterns that can be inovoked pressint the 1-9 keys. For the enemies, this represents the change of patterns that are invoked from [[modifiers.xml]].
   * **name** - Type, or group of patterns names. For the players, the names must to be "1", "2", ... "9" so they can be invoked using the 1-9 keys. For the enemies, you can put any name and then call ir from [[modifiers.xml]].
   * **<Pattern/>** - A pattern applied to a single bullet. Multiple definition of <Pattern/> are allowed.
@@ -47,12 +30,8 @@ Italic represents the **attributes**.
       * **<variable>** - To modify a value of the character just add a attribute like this <variable name>="<new value>" (example: angle="45"). Please notice that not all the variables are modifiable. Take a look at the Non mofiable variables.
 
 ##Non modifiable variables
-The following variables are not modifiable under <Modifier/>.
+The following variables are not modifiable under \<Modifier/>.
 
 * **bullet**
 * **startup**
 * **cooldown**
-
-##Cookbook
-
-You can find quick XML recipes examples in the [[Cookbook#Player_and_enemy_patterns|Cookbook]].
