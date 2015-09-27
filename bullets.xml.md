@@ -6,11 +6,11 @@
 Bold represents the **Tags**.
 
 Italic represents the **attributes**.
-* **\<Bullet/>**[allows multiple] - Single bullet definition.
-  * **name**[string] - Bullet's name will be used in the patterns.xml file.
-  * **sound**[string] - Sound file (OGG) that will be played each time the bulet is launched if is not already playing.
-  * **sound_hit**[string] - Sound file (OGG) that will be played when the bullet collides.
-  * **damage**[integer] - Damage deald by the bullet.
+* **\<Bullet/>** [allows multiple] - Single bullet definition.
+  * **name** [string] - Bullet's name will be used in the patterns.xml file.
+  * **sound** [string] - Sound file (OGG) that will be played each time the bulet is launched if is not already playing.
+  * **sound_hit** [string] - Sound file (OGG) that will be played when the bullet collides.
+  * **damage** [integer] - Damage deald by the bullet.
     * **\<Hitbox/>** - Bullet's single hitbox, multiple \<Hitbox/> tags are allowed.
       * **x** - Hitbox x position relative to the character.
       * **y** - Hitbox y position relative to the character.
