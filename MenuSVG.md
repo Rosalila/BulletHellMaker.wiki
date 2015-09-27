@@ -1,4 +1,4 @@
-[[File:MenuSVG.png|thumb]]Menus are desinged to be created and edited using the SVG format so you can use [http://inkscape.org/ Inkscape] as a GUI. Inside Inkscape just pres <ctrl + shift + x> and you can add, delete and set SVG tags and attributes. However you can edit them whitout Inkscape because SVG works the same way as XML.
+[[File:MenuSVG.png|thumb]]Menus are desinged to be created and edited using the SVG format so you can use [http://inkscape.org/ Inkscape] as a GUI. Inside Inkscape just pres \<ctrl + shift + x> and you can add, delete and set SVG tags and attributes. However you can edit them whitout Inkscape because SVG works the same way as XML.
 ==Image description==
 
 * The **tags** are colored in **emerald**.
@@ -14,9 +14,9 @@
 Bold represents the **Tags**.
 
 Italic represents the **attributes**.
-* **<svg/>** - Standard that let us know that we're using SVG.
-  * **<g/>** - SVG standard that indicates where are the graphics components.
-    * **<image/> (no type)** - Image displayed on the menu. Allows sonme effects as fade in or displacement.
+* **\<svg/>** - Standard that let us know that we're using SVG.
+  * **\<g/>** - SVG standard that indicates where are the graphics components.
+    * **\<image/> (no type)** - Image displayed on the menu. Allows sonme effects as fade in or displacement.
       * ​**xlink:href** - Image path, select a relative path so the game can work on multiple PCs.
       * **x** - Image position x on the screen.
       * **y** - Image position y on the screen.
@@ -28,7 +28,7 @@ Italic represents the **attributes**.
       * **stop_displacement_y_at** - Stops the displacement_y at this iteration.
       * **fade_in_initial** - Initial transparency value from 0 to 255.
       * **fade_in_speed** - Each iteration, this value will be added to the tranparency of the image.
-    * **<image/> (type="button")** - Button that send us to another menu.
+    * **\<image/> (type="button")** - Button that send us to another menu.
       * ​**xlink:href** - Button image path, select a relative path so the game can work on multiple PCs.
       * **action** - Action that will be executed when pressed. For now the only action available is "load" to load another menu.
       * **load_menu** - Menu to load path, select a relative path so the game can work on multiple PCs.
@@ -43,7 +43,7 @@ Italic represents the **attributes**.
       * **text_x_selected** - Text position x when the button is selected, this is relative to the button position.
       * **text_y_selected** - Text position y when the button is selected, this is relative to the button position.
       * **text_selected** - Text displayed when the button is selected.
-    * **<rect/> (type="char_select")** - Character selector.
+    * **\<rect/> (type="char_select")** - Character selector.
       * **x** - Character selector position x on the screen.
       * **y** - Character selector position y on the screen.
       * **size_x** - Amounts of columns of selectable characters.
@@ -62,7 +62,7 @@ Italic represents the **attributes**.
       * **player_1_cursor_y** - Player 1 cursor's initial position y.
       * **player_2_cursor_x** - Player 2 cursor's initial position x.
       * **player_2_cursor_y** - Player 2 cursor's initial position y.
-    * **<​rect/> (type="stage_select")** - Stage selector.
+    * **\<​rect/> (type="stage_select")** - Stage selector.
       * **x** - Stage selector position x on the screen.
       * **y** - Stage selector position y on the screen.
       * **arrow_left_x** - Left arrow position x, relative to the stage select position.
@@ -77,7 +77,7 @@ Italic represents the **attributes**.
       * **arrow_right_x_selected** - Right arrow position x on selected, relative to the stage select position.
       * **arrow_right_y_selected** - Right arrow position y on selected, relative to the stage select position.
       * **path_right_selected** - Left arrow image path on selected.
-    * **<text/>** - Text displayed in the menu
+    * **\<text/>** - Text displayed in the menu
       * **x** - Text position in the screen's x axsis.
       * **y** - Text position in the screen's y axsis.
-      * **<tspan/>** - The <tspan/> text (not the attributes, the text) represents the text displayed.
+      * **\<tspan/>** - The \<tspan/> text (not the attributes, the text) represents the text displayed.
