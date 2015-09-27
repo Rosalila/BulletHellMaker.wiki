@@ -3,24 +3,24 @@
 ##Tags description
 
 * **\<Fullscreen/>** - Determines if the fullscreen mode is enabled.
-  * *enabled* - Type "yes" or "no" to enable/disable the fullscreen mode.
+  * *enabled* [yes/no] [mandatory] - Type "yes" or "no" to enable/disable the fullscreen mode.
 * **\<Resolution/>** - Determines the game resolution.
-  * *​x* - Defines the resolution width.
-  * *​y* - Defines the resolution height.
+  * *​x* [integer] [mandatory] - Defines the resolution width.
+  * *​y* [integer] [mandatory] - Defines the resolution height.
 * **\<​ScreenSize/>** - Determines the screen size.
-  * *x* - Screen width.
-  * *y* - Screen height.
+  * *x* [integer] [mandatory] - Screen width.
+  * *y* [integer] [mandatory] - Screen height.
 * **\<YouLose/>** - Animation displayed when the player lost.
-  * *sprite* - Single animation frame.
-  * *path* - The image's path.
-  * **\<YouWin/>** - Animation displayed when the player wins.
-  * *sprite* - Single animation frame.
-  * *​path* - The image path.
+  * **\<sprite/>** [allows multiple] - Single animation frame.
+    * *​path* [string] [mandatory] - The image path.
+* **\<YouWin/>** - Animation displayed when the player wins.
+  * **\<sprite/>** [allows multiple] - Single animation frame.
+    * *​path* [string] [mandatory] - The image path.
 * **\<Font/>** - Font file used for menu and HUD messages.
-  * *red* - Red color value from 0 to 255.
-  * *green* - Green color value from 0 to 255.
-  * *blue* - Blue color value from 0 to 255.
-  * *size* - Font size.
+  * *red* [integer] [default=0] - Red color value from 0 to 255.
+  * *green* [integer] [default=0] - Green color value from 0 to 255.
+  * *blue* [integer] [default=0] - Blue color value from 0 to 255.
+  * *size* [integer] [default=0] - Font size.
 * **\<Chars/>** - Playable characters that the engine will look for.
   * *\<char/>* - Represents a single playable character.
   * *name* - The characters name, this name has to match with the folder name under chars/.
