@@ -2,9 +2,6 @@
 
 ##Tags and attributes description
 
-Bold represents the **Tags**.
-
-Italic represents the **attributes**.
 * **\<Bullet/>** [allows multiple] - Single bullet definition.
   * *name* [string] [mandatory] - Bullet's name will be used in the patterns.xml file.
   * *sound* [string] [default = no sound] - Sound file (OGG) that will be played each time the bulet is launched if is not already playing.
