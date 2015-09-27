@@ -8,7 +8,7 @@ Root directory of the game.
 
 ##chars
 
-Under this directory you can create as playable characters as you want separated by folders. Always remember to add the new characters to config.xml with the same name as the folder so the engine recognizes it.
+Under this directory you can create as playable characters as you want separated by folders. Always remember to add the new characters to [[config.xml]] with the same name as the folder so the engine recognizes it.
 - sounds/ - You can place all the character's sound effects here.
 - sprites/ - You can place all the character's sprites here.
 - [[bullets.xml]] - Definition of the character's bullets.
@@ -20,7 +20,7 @@ Under this directory you can create as playable characters as you want separated
 
 ##stages
 
-Under this directory you can create as stages as you want separated by folders. Always remember to add the new stages to config.xml with the same name as the folder so the engine recognizes it. Additionaly you create the stage boss under this file.
+Under this directory you can create as stages as you want separated by folders. Always remember to add the new stages to [[config.xml]] with the same name as the folder so the engine recognizes it. Additionaly you create the stage boss under this file.
 
 
 - images/ - Stage image files (.png).
@@ -36,7 +36,7 @@ Under this directory you can create as stages as you want separated by folders. 
 
 ##menu
 The menus are defined in the SVG format. You can open them and edit them isung inkscape.
-- [[MenuSVG|main_menu.svg]]
+- [[MenuSVG]]
 - no_portrait.png - Image shown in the character select menu when there are not enough protraits.
 - audio/back.ogg - Sound played when a menu is closed.
 - audio/move.ogg - Sound played when the menu curosor is moved.
