@@ -10,18 +10,18 @@ Italic represents the **attributes**.
   * **name** [string] - Bullet's name will be used in the patterns.xml file.
   * **sound** [string] - Sound file (OGG) that will be played each time the bulet is launched if is not already playing.
   * **sound_hit** [string] - Sound file (OGG) that will be played when the bullet collides.
-  * **damage** [integer] - Damage deald by the bullet.
-    * **\<Hitbox/>** - Bullet's single hitbox, multiple \<Hitbox/> tags are allowed.
-      * **x** - Hitbox x position relative to the character.
-      * **y** - Hitbox y position relative to the character.
-      * **width** - Hitbox width.
-      * **height** - Hitbox height.
-      * **angle** - Hitbox rotation by its own center.
-    * **\<Sprite/>** - Bullet's single animation frame.
-      * **​path** - Image file path.
+  * **damage** [integer] - Damage dealt by the bullet.
+    * **\<Hitbox/>** [allows multiple] - Bullet's single hitbox, multiple \<Hitbox/> tags are allowed.
+      * **x** [integer] - Hitbox x position relative to the character.
+      * **y** [integer] - Hitbox y position relative to the character.
+      * **width** [integer] - Hitbox width.
+      * **height** [integer] - Hitbox height.
+      * **angle** [integer] - Hitbox rotation by its own center.
+    * **\<Sprite/>** [allows multiple] - Bullet's single animation frame.
+      * **​path** [string] - Image file path.
       * **\<OnHit/>** - Animation triggered before disapear.
-        * **\<Sprite/>** - Single animation frame displayed before disapear.
-          * **​path** - Image file path.
+        * **\<Sprite/>** [allows multiple] - Single animation frame displayed before disapear.
+          * **​path** [string] - Image file path.
 
 ##Cookbook
 
