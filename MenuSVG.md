@@ -1,6 +1,6 @@
 #Menu definition
 
-Menus are desinged to be created and edited using the SVG format so you can use [http://inkscape.org/](Inkscape) as a GUI. Inside Inkscape just pres \<ctrl + shift + x> and you can add, delete and set SVG tags and attributes. However you can edit them whitout Inkscape because SVG works the same way as XML.
+Menus are desinged to be created and edited using the SVG format so you can use [Inkscape](http://inkscape.org/) as a GUI. Inside Inkscape just pres \<ctrl + shift + x> and you can add, delete and set SVG tags and attributes. However you can edit them whitout Inkscape because SVG works the same way as XML.
 
 ==Tags description==
 Bold represents the **Tags**.
