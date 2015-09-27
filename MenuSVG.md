@@ -10,7 +10,7 @@ Italic represents the **attributes**.
 
 * **\<svg/>** - Standard that let us know that we're using SVG.
   * **\<g/>** - SVG standard that indicates where are the graphics components.
-    * **\<image/> [allows multiple] (no type)** - Image displayed on the menu. Allows sonme effects as fade in or displacement.
+    * **\<image/> (no type) [allows multiple]** - Image displayed on the menu. Allows sonme effects as fade in or displacement.
       * ​*xlink:href* [string] [mandatory] - Image path, select a relative path so the game can work on multiple PCs.
       * *x* [integer] [default = 0] - Image position x on the screen.
       * *y* [integer] [default = 0] - Image position y on the screen.
@@ -57,20 +57,20 @@ Italic represents the **attributes**.
       * *player_2_cursor_x* [integer] [default = 0] - Player 2 cursor's initial position x.
       * *player_2_cursor_y* [integer] [default = 0] - Player 2 cursor's initial position y.
     * **\<​rect/> (type="stage_select")** - Stage selector.
-      * **x** - Stage selector position x on the screen.
-      * **y** - Stage selector position y on the screen.
-      * **arrow_left_x** - Left arrow position x, relative to the stage select position.
-      * **arrow_left_y** - Left arrow position y, relative to the stage select position.
-      * **path_left** - Left arrow image path.
-      * **arrow_right_x** - Right arrow position x, relative to the stage select position.
-      * **arrow_right_y** - Right arrow position y, relative to the stage select position.
-      * **path_right** - Right arrow image path.
-      * **arrow_left_x_selected** - Left arrow position x on selected, relative to the stage select position.
-      * **arrow_left_y_selected** - Left arrow position y on selected, relative to the stage select position.
-      * **path_left_selected** - Left arrow image path on selected.
-      * **arrow_right_x_selected** - Right arrow position x on selected, relative to the stage select position.
-      * **arrow_right_y_selected** - Right arrow position y on selected, relative to the stage select position.
-      * **path_right_selected** - Left arrow image path on selected.
+      * *x* [integer] [default = 0] - Stage selector position x on the screen.
+      * *y* [integer] [default = 0] - Stage selector position y on the screen.
+      * *arrow_left_x* [integer] [default = x] - Left arrow position x, relative to the stage select position.
+      * *arrow_left_y* [integer] [default = y] - Left arrow position y, relative to the stage select position.
+      * *path_left* [string] [default = none] - Left arrow image path.
+      * *path_left_selected*  [string] [default = path_left] - Left arrow image path on selected.
+      * *arrow_right_x* [integer] [default = x] - Right arrow position x, relative to the stage select position.
+      * *arrow_right_y* [integer] [default = y] - Right arrow position y, relative to the stage select position.
+      * *path_right* [string] [default = none] - Right arrow image path.
+      * *path_right_selected* [string] [default = path_right] - Left arrow image path on selected.
+      * *arrow_left_x_selected* [integer] [default = x] - Left arrow position x on selected, relative to the stage select position.
+      * *arrow_left_y_selected* [integer] [default = y] - Left arrow position y on selected, relative to the stage select position.
+      * *arrow_right_x_selected* [integer] [default = x] - Right arrow position x on selected, relative to the stage select position.
+      * *arrow_right_y_selected* [integer] [default = y] - Right arrow position y on selected, relative to the stage select position.
     * **\<text/>** - Text displayed in the menu
       * **x** - Text position in the screen's x axsis.
       * **y** - Text position in the screen's y axsis.
