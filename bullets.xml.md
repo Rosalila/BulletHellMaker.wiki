@@ -8,7 +8,7 @@ Italic represents the **attributes**.
 * **\<Bullet/>** [allows multiple] - Single bullet definition.
   * *name* [string] [mandatory] - Bullet's name will be used in the patterns.xml file.
   * *sound* [string] [default = no sound] - Sound file (OGG) that will be played each time the bulet is launched if is not already playing.
-  * **sound_hit** [string] [default = no sound] - Sound file (OGG) that will be played when the bullet collides.
+  * *sound_hit* [string] [default = no sound] - Sound file (OGG) that will be played when the bullet collides.
   * *damage* [integer] [default = 0] - Damage dealt by the bullet.
     * **\<Hitbox/>** [allows multiple] - Bullet's single hitbox, multiple \<Hitbox/> tags are allowed.
       * *x* [integer] [default = 0] - Hitbox x position relative to the character.
