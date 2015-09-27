@@ -22,16 +22,16 @@
     * *duration* [integer] [default = forever] - After this amount of iterations, the bullet will disapear.
     * *random_angle* [integer] [default = no] - Adds a random angle at startup from 0 to this value.
     * *aim_player* [yes/no] [default = no] - Determines if the bullet will aim the player at startup.
-    * *independent_br* [yes/no] [default = 0] - Determines if the bullet rotation is independent to the **angle**.
+    * *independent_br* [yes/no] [default = 0] - Determines if the bullet rotation is independent to the *angle*.
     * *bullet_rotation* [integer] [default = 0] - Initial bullet rotation.
-    * *br_change* [integer] [default = 0] - Each iteration this amount is added to the **bullet_rotation**.
+    * *br_change* [integer] [default = 0] - Each iteration this amount is added to the *bullet_rotation*.
     * **\<Modifier/>** - Modifies the character variables in a given iteration.
-      * *at* - Iteration to modify the values.
-      * *VARIABLE_NAME* - To modify a value of the character just add a attribute like this <variable name>="<new value>" (example: angle="45"). Please notice that not all the variables are modifiable. Take a look at the Non mofiable variables.
+      * *at* [integer] [mandatory] - Iteration to modify the values.
+      * *VARIABLE_NAME* [integer, string or yes/no] [allowed multiple] - To modify a value of the character just add a attribute like this <variable name>="<new value>" (example: angle="45"). Please notice that not all the variables are modifiable. Take a look at the Non mofiable variables.
 
 ##Non modifiable variables
 The following variables are not modifiable under \<Modifier/>.
 
-* **bullet**
-* **startup**
-* **cooldown**
+* *bullet*
+* **startup*
+* *cooldown*
