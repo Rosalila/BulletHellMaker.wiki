@@ -30,7 +30,7 @@
       * *VARIABLE_NAME* [integer, string or yes/no] [allowed multiple] - To modify a value of the character just add a attribute like this <variable name>="<new value>" (example: angle="45"). Please notice that not all the variables are modifiable. Take a look at the Non modifiable variables.
 
 ##Non modifiable variables
-The following variables are not modifiable under \<Modifier/>.
+The following variables are not modifiable under **\<Modifier/>**.
 
 * *bullet*
 * *startup*
