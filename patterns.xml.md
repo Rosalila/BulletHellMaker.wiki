@@ -27,11 +27,11 @@
     * *br_change* [integer] [default = 0] - Each iteration this amount is added to the *bullet_rotation*.
     * **\<Modifier/>** - Modifies the character variables in a given iteration.
       * *at* [integer] [mandatory] - Iteration to modify the values.
-      * *VARIABLE_NAME* [integer, string or yes/no] [allowed multiple] - To modify a value of the character just add a attribute like this <variable name>="<new value>" (example: angle="45"). Please notice that not all the variables are modifiable. Take a look at the Non mofiable variables.
+      * *VARIABLE_NAME* [integer, string or yes/no] [allowed multiple] - To modify a value of the character just add a attribute like this <variable name>="<new value>" (example: angle="45"). Please notice that not all the variables are modifiable. Take a look at the Non modifiable variables.
 
 ##Non modifiable variables
 The following variables are not modifiable under \<Modifier/>.
 
 * *bullet*
-* **startup*
+* *startup*
 * *cooldown*
