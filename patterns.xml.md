@@ -4,7 +4,7 @@
 
 * **\<Type/>** - Group of patterns. For the players, this represent the change of patterns that can be inovoked pressint the 1-9 keys. For the enemies, this represents the change of patterns that are invoked from [[modifiers.xml]].
   * *name* [string] [mandatory] - Type, or group of patterns names. For the players, the names must to be "1", "2", ... "9" so they can be invoked using the 1-9 keys. For the enemies, you can put any name and then call ir from [[modifiers.xml]].
-  * **<Pattern/>** [allow multiple] - A pattern applied to a single bullet. Multiple definition of <Pattern/> are allowed.
+  * **\<Pattern/>** [allow multiple] - A pattern applied to a single bullet. Multiple definition of <Pattern/> are allowed.
     * ​*bullet* [string] [mandatory] - Bullet name defined in [[bullets.xml]].
     * *velocity* [integer] [default = 0] - Initial velocity.
     * *max_velocity* [integer] [default = 9999999] - Maximum velocity.
