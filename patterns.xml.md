@@ -30,8 +30,8 @@
       * *VARIABLE_NAME* [integer, string or yes/no] [allowed multiple] - To modify a value of the character just add a attribute like this <variable name>="<new value>" (example: angle="45"). Please notice that not all the variables are modifiable. Take a look at the Non modifiable variables.
   * **\<Repeat/>** [allow multiple] - Add multiple patterns with few code lines.
     * *amount* [integer] [mandatory] - Amount of times that the pattern will be reproduced.
-    * *VARIABLE_NAME* [integer, string or yes/no] [allowed multiple] - To modify a value of the pattern just add a attribute like this <variable name>="<value>" (example: angle="45"). Each repetition the value defied will be added to the pattern reproduced. Only integer attributes can be changed.
-    * **\<Pattern/>** [allow multiple] - The same tag previously defined.
+    * *VARIABLE_NAME* [integer, string or yes/no] [allowed multiple] - Reproduced pattern's attributes that will be modified. To do so write the attribute's name and value like this <variable name>="<value>" (example: angle="45"). Each repetition the value defied will be added to the pattern reproduced. Only integer attributes can be changed.
+    * **\<Pattern/>** [allow multiple] - Base pattern that will be reproduced. This is same tag previously defined.
 
 ##Non modifiable variables
 The following variables are not modifiable under **\<Modifier/>**.
