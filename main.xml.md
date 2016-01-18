@@ -24,3 +24,29 @@
   * *sound* [string] [default = no sound] - The sound played at the beginning of the state change. This sound is not looped.
     * ​**\<Sprite/>** - Single character's animation frame.
       * ​*path* [string] [mandatory] - Image file path.
+
+* **\<FlatShadow/>** - Flat Shadow with alpha channel gradient.
+  * **\<CaseRight/>** - List of points when the sprite is in the right side of the light source.
+      * **\<Point/>** [allows multiple] - List of points that adjust the shadow to the sprite.
+        * *x* [integer] [mandatory] - X position.
+        * *x* [integer] [mandatory] - Y position.
+        * **\<Inbetween/>** - List of points when the sprite is in the right side of the light source.
+          * **\<Point/>** [allows multiple] - Aditional points to adjust complex sprites.
+            * *x* [integer] [mandatory] - X position.
+            * *x* [integer] [mandatory] - Y position.
+  * **\<CaseLeft/>** - List of points when the sprite is in the left side of the light source.
+      * **\<Point/>** [allows multiple] - List of points that adjust the shadow to the sprite.
+        * *x* [integer] [mandatory] - X position.
+        * *x* [integer] [mandatory] - Y position.
+        * **\<Inbetween/>** - List of points when the sprite is in the right side of the light source.
+          * **\<Point/>** [allows multiple] - Aditional points to adjust complex sprites.
+            * *x* [integer] [mandatory] - X position.
+            * *x* [integer] [mandatory] - Y position.
+  * **\<CaseTop/>** - List of points when the sprite is below the light source.
+      * **\<Point/>** [allows multiple] - List of points that adjust the shadow to the sprite.
+        * *x* [integer] [mandatory] - X position.
+        * *x* [integer] [mandatory] - Y position.
+        * **\<Inbetween/>** - List of points when the sprite is in the right side of the light source.
+          * **\<Point/>** [allows multiple] - Aditional points to adjust complex sprites.
+            * *x* [integer] [mandatory] - X position.
+            * *x* [integer] [mandatory] - Y position.
