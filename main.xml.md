@@ -19,8 +19,8 @@
   * *hp* [integer] [default = 100] - Character hit points.
   * *initial_x* [integer] [default = 100] - Position x of the character at the beginning of the stage.
   * *initial_y* [integer] [default = 100] - Position y of the character at the beginning of the stage.
-  * **\<Sprites/>** - Character's animations depending on the state.
-    * *orientation* [string] [mandatory] - The state of the character. ("idle", "up","down","left", "right", "destroyed for the player) ("idle", "destroyed" for the enemy).
-    * *sound* [string] [default = no sound] - The sound played at the beginning of the state change. This sound is not looped.
-      * ​**\<Sprite/>** - Single character's animation frame.
-        * ​*path* [string] [mandatory] - Image file path.
+* **\<Sprites/>** - Character's animations depending on the state.
+  * *orientation* [string] [mandatory] - The state of the character. ("idle", "up","down","left", "right", "destroyed for the player) ("idle", "destroyed" for the enemy).
+  * *sound* [string] [default = no sound] - The sound played at the beginning of the state change. This sound is not looped.
+    * ​**\<Sprite/>** - Single character's animation frame.
+      * ​*path* [string] [mandatory] - Image file path.
