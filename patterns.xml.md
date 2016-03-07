@@ -25,6 +25,9 @@
     * *independent_br* [yes/no] [default = 0] - Determines if the bullet rotation is independent to the *angle*.
     * *bullet_rotation* [integer] [default = 0] - Initial bullet rotation.
     * *br_change* [integer] [default = 0] - Each frame this amount is added to the *bullet_rotation*.
+    * *undestructable* [yes/no] [default = no] - The pattern won't be destroyed on hit.
+    * *collides_bullets* [yes/no] [default = no] - The pattern collides and destroys opponents bullets.
+    * *collides_opponent* [yes/no] [default = yes] - The pattern collides and hits the opponent.
     * **\<Modifier/>** - Modifies the character variables in a given frame.
       * *at* [integer] [mandatory] - Frame where the values are going to be modified.
       * *VARIABLE_NAME* [integer, string or yes/no] [allowed multiple] - To modify a value of the character just add a attribute like this <variable name>="<new value>" (example: angle="45"). Please notice that not all the variables are modifiable. Take a look at the Non modifiable variables.
