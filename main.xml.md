@@ -19,10 +19,16 @@
   * *hp* [integer] [default = 100] - Character hit points.
   * *initial_x* [integer] [default = 100] - Position x of the character at the beginning of the stage.
   * *initial_y* [integer] [default = 100] - Position y of the character at the beginning of the stage.
-* **\<Shield/>** - Main attributes of the character.
+* **\<Shield/>** - Passive ability: Proration shield.
   * ​*max_shield* [integer] [default = 0] - The shield value set on hit.
   * ​*shield_fade* [integer] [default = 0] - The shield's decreasing value per frame.
   * ​*proration* [integer] [default = 100] - Percentage of that will be taken on hit. This percentange of damage stacks with the percentage of the shield active. This will only be aplied if the shield is activated.
+* **\<Charge/>** - Throw a bomb when charged.
+  * ​*max_charge* [integer] [default = 0] - The the charge value when it'ready to throw the bomb.
+  * ​*charge_velocity* [integer] [default = 0] - The shield's increasing value per frame.
+  * ​*x* [integer] [default = 0] - The shield's offset position x.
+  * ​*y* [integer] [default = 0] - The shield's offset position y.
+  * ​*sprite* [string] [default = none] - Shield's image path.
 * **\<Sprites/>** - Character's animations depending on the state.
   * *orientation* [string] [mandatory] - The state of the character. ("idle", "up","down","left", "right", "destroyed for the player) ("idle", "destroyed" for the enemy).
   * *sound* [string] [default = no sound] - The sound played at the beginning of the state change. This sound is not looped.
