@@ -23,6 +23,8 @@
   * ​*max_shield* [integer] [default = 0] - The shield value set on hit.
   * ​*shield_fade* [integer] [default = 0] - The shield's decreasing value per frame.
   * ​*proration* [integer] [default = 100] - Percentage of that will be taken on hit. This percentange of damage stacks with the percentage of the shield active. This will only be aplied if the shield is activated.
+* **\<Parry/>** - Press the shoot button to parry the enemy bullets.
+  * ​*duration* [integer] [default = 0] - The parry window in term of frames.
 * **\<Charge/>** - Throw a bomb when charged.
   * ​*max_charge* [integer] [default = 0] - The the charge value when it'ready to throw the bomb.
   * ​*charge_velocity* [integer] [default = 0] - The shield's increasing value per frame.
