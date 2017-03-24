@@ -1,13 +1,13 @@
 In this page you will find the all the folder and files you can edit or create to make a game.
 
-##Games's root directory
+## Games's root directory
 * STG - The binary (STG.exe in windows) double click this to run the game.
 * log - Log of the last game run, you can find here the errors in the XML. If you want to report a bug please send this file right after the game crashed.
 
-##assets/
+## assets/
 * [[config.xml]] - Definition of game settings.
 
-##assets/chars/CHARACTER_NAME
+## assets/chars/CHARACTER_NAME
 
 Under this directory you can create as playable characters as you want separated by folders. Always remember to add the new characters to [[config.xml]] with the same name as the folder so the engine recognizes it.
 - sounds/ - You can place all the character's sound effects here.
@@ -19,7 +19,7 @@ Under this directory you can create as playable characters as you want separated
 - thumbnail.png - Thumbnail of the player on the character select menu.
 - life_bar.png - Life bar container.
 
-##assets/stages/STAGE_NAME
+## assets/stages/STAGE_NAME
 
 Under this directory you can create as stages as you want separated by folders. Always remember to add the new stages to [[config.xml]] with the same name as the folder so the engine recognizes it. Additionaly you create the stage boss under this file.
 
@@ -34,12 +34,12 @@ Under this directory you can create as stages as you want separated by folders. 
 - Enemy/sprites/ - Enemy images files (.png).
 - Enemy/life_bar.png - Life bar container.
 
-##assets/menu
+## assets/menu
 The menus are defined in the SVG format. You can open them and edit them isung inkscape.
 - [[MenuSVG]]
 - no_portrait.png - Image shown in the character select menu when there are not enough protraits.
 
-##assets/menu/audio
+## assets/menu/audio
 - audio/back.ogg - Sound played when a menu is closed.
 - audio/move.ogg - Sound played when the menu curosor is moved.
 - audio/move_char.ogg - Sound played when the character select cursor is moved.
@@ -47,7 +47,7 @@ The menus are defined in the SVG format. You can open them and edit them isung i
 - audio/select.ogg - Sound played when a button is pressed.
 - audio/select_char.ogg - Sound played when a character is selected.
 
-##assets/misc
+## assets/misc
 You place here the global game assets
 - font.ttf - the global font of the game
 - dialogue_bg.png - the global dialogues of the game
