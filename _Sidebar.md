@@ -1,4 +1,4 @@
-##XML Legend
+## XML Legend
 
 * Bold represents the **Tags**.
 * Italic represents the *attributes*.
