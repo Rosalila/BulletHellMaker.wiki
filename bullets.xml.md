@@ -1,6 +1,6 @@
-#Character's bullets definition
+# Character's bullets definition
 
-##Tags and attributes description
+## Tags and attributes description
 
 * **\<Bullet/>** [allows multiple] - Single bullet definition.
   * *name* [string] [mandatory] - Bullet's name will be used in the patterns.xml file.
